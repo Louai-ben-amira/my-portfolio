@@ -78,6 +78,25 @@ export default function Portfolio() {
         {
             id: 3,
             type: "WebApp",
+            title: "TuniMarket - Digital Marketplace Platform",
+            shortDesc: "TuniMarket is a fully-featured e-commerce platform specifically designed for the instant delivery of digital products in Tunisia.",
+            description: "TuniMarket is a fully-featured e-commerce platform specifically designed for the instant delivery of digital products in Tunisia. Built with modern technologies, it bridges the gap between digital merchants and Tunisian consumers by offering seamless local payment integration and an optimized guest checkout experience.",
+            tech: ["React", "TypeScript", "Tailwind CSS", "Django", "PostgreSQL", "Stripe"],
+            github: "https://github.com/Louai-ben-amira/TuniMarket",
+            image: "/media/home.png",
+            gallery: [
+                "/media/home.png",
+                "/media/product.png",
+                "/media/detail product.png",
+                "/media/dashboard.png",
+                "/media/checkout.png",
+                "/media/track order.png",
+            ],
+            features: ["Marketplace", "Real-time Order Tracking", "Payment Gateway", "Admin Dashboard", "User Reviews"]
+        },
+        {
+            id: 4,
+            type: "WebApp",
             title: "Inventory Management System",
             shortDesc: "Track inventory and sales.",
             description: "A comprehensive inventory management system designed to streamline stock tracking and sales operations. This platform provides real-time inventory updates, automated reordering alerts, and detailed sales analytics. It features a user-friendly interface for easy product management and order processing.",
